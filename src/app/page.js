@@ -75,7 +75,7 @@ export default function GDGLandingPage() {
   return (
     <div className="light">
       <Head>
-        <title>GDG SKNCOE</title>
+        <title>Slido</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <link
           href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;800&display=swap"
@@ -172,25 +172,7 @@ export default function GDGLandingPage() {
           gap: 2.5rem;
         }
 
-        .header-socials-wrapper {
-          display: flex;
-          align-items: center;
-          gap: 18px;
-        }
-
-        .header-social-icon {
-          color: #4b5563;
-          transition: color 0.3s ease, transform 0.3s ease;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-        }
-
-        .header-social-icon:hover {
-          color: var(--google-blue);
-          transform: translateY(-2px);
-        }
-
+     
         .admin-link {
           text-decoration: none;
           color: #4b5563;
@@ -652,9 +634,8 @@ export default function GDGLandingPage() {
           .logo-text span {
             display: none;
           }
-          .header-socials-wrapper {
-            display: none; /* Only hide on very tiny screens to save space for Admin button */
-          }
+         
+        
         }
       `}</style>
 
@@ -663,36 +644,13 @@ export default function GDGLandingPage() {
           <Link href="/" className="logo-container">
             <QuizSparkLogo size={42} />
             <div className="logo-text">
-              GDG SKNCOE
-              <span className="logo-subtext">On Campus</span>
+              Slido
+              <span className="logo-subtext">Clone</span>
             </div>
           </Link>
 
           <nav className="nav-right-section">
-            {/* Added custom CSS classes to ensure these always display correctly */}
-            <div className="header-socials-wrapper">
-              <a
-                href="https://www.instagram.com/gdg_skncoe?igsh=MWNrcmlha2NzejJmag=="
-                aria-label="Instagram"
-                className="header-social-icon"
-              >
-                <FaInstagram size={22} />
-              </a>
-              <a
-                href="https://www.linkedin.com/company/gdgoncampus/"
-                aria-label="LinkedIn"
-                className="header-social-icon"
-              >
-                <FaLinkedin size={22} />
-              </a>
-              <a 
-                href="#" 
-                aria-label="GitHub" 
-                className="header-social-icon"
-              >
-                <FaGithub size={22} />
-              </a>
-            </div>
+           
             
             <Link href="/admin" className="admin-link">
               Admin Portal
@@ -874,48 +832,7 @@ export default function GDGLandingPage() {
           </section>
         </main>
 
-        <footer className="footer">
-          <div className="footer-container">
-            <div className="footer-section footer-brand">
-              <div className="footer-logo-box">
-                <QuizSparkLogo size={56} />
-                <div className="footer-text-group">
-                  <span className="footer-on-campus">ON CAMPUS</span>
-                  <span className="footer-college-name">
-                    Smt. Kashibai Navale College of Engineering
-                  </span>
-                </div>
-              </div>
-            </div>
-
-            <div className="footer-section footer-center">
-              <p className="copyright">© 2024 All Rights Reserved</p>
-              <a href="mailto:contact@gdgskncoe.com" className="email-pill">
-                <FaEnvelope /> contact@gdgskncoe.com
-              </a>
-            </div>
-
-            <div className="footer-section">
-              <div className="footer-social-links">
-                <a
-                  href="https://www.instagram.com/gdg_skncoe?igsh=MWNrcmlha2NzejJmag=="
-                  aria-label="Instagram"
-                >
-                  <FaInstagram size={20} />
-                </a>
-                <a
-                  href="https://www.linkedin.com/company/gdgoncampus/"
-                  aria-label="LinkedIn"
-                >
-                  <FaLinkedin size={20} />
-                </a>
-                <a href="#" aria-label="GitHub">
-                  <FaGithub size={20} />
-                </a>
-              </div>
-            </div>
-          </div>
-        </footer>
+        
       </div>
     </div>
   );
